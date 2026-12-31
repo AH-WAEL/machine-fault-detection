@@ -27,7 +27,7 @@ pip install -r requirements.txt
 python infer.py path/to/recordings
 ```
 
-It expects files named `1.wav`, `2.wav` and so on, and writes the predicted classes to `results.txt`.
+It expects files named `1.wav`, `2.wav` and so on, and writes the predicted classes to `results.txt` and the time per file to `time.txt`.
 
 ## Team
 
