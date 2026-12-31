@@ -12,7 +12,7 @@ Team project for the Pattern Recognition and Neural Networks course at Cairo Uni
 
 ## Results
 
-Trained on 39,365 recordings and tested on 8,436 others from the same dataset, it got one wrong. The split was random within one dataset, so this doesn't show how it would do on other machines or microphones.
+Trained on 39,365 recordings and tested on 8,436 others from the same dataset, the model got one wrong. The split was random within one dataset, so this doesn't show how it would do on other machines or microphones.
 
 ![Training curves](training_curves.png)
 
